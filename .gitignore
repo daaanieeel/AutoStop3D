@@ -1,0 +1,6 @@
+autostop_crossq
+autostop_crossq_*
+recordings
+recordings_*
+correlation_plot.png
+training_stats.csv
